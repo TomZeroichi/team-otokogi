@@ -206,3 +206,6 @@ html,body{width:100%;max-width:100%;overflow-x:hidden!important;overscroll-behav
 
 /* 管理者の削除操作はカード長押しのみ。通常表示はメンバー一覧と同じ */
 .member-list .member-removable{user-select:none;-webkit-user-select:none;touch-action:manipulation}.member-list .member-removable.deleting{opacity:.58}
+
+/* 記録画面：参加者選択をSafariでも確実にタップできるようにする */
+.participant-guide{display:block;margin:1px 0 5px;font-size:10px;line-height:1.35;color:#6a4b2b}.participants .person-chip{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
